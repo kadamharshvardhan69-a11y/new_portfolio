@@ -1,165 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshvardhan Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <link rel="stylesheet" href="style.css">
-
-  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
   <!-- NAVBAR -->
-  <nav>
-    <div class="left">
-      <a href="/">Harshvardhan kadam </a>
+  <header class="navbar">
+    <div class="logo">Harshvardhan</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Harshvardhan</span></h1>
+      <p>Full Stack Developer | AI & ML Enthusiast</p>
+
+      <a href="#projects" class="btn-primary">View My Work</a>
     </div>
 
-    <div class="right">
-      <a href="https://github.com/kadamharshvardhan69-a11y" target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-github"></i>
-        <span>Github</span>
-      </a>
-      
-      <a href="https://www.linkedin.com/in/harshvardhan-kadam-817043292" target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-linkedin"></i>
-        <span>Linkedin</span>
-      </a>
-      
-      <a href="mailto:kadamharshvardhan69@gmail.com">
-        <i class="fa-solid fa-envelope"></i>
-        <span>Email</span>
-      </a>
+    <div class="hero-img">
+      <img src="./profile.jpeg" alt="profile picture">
     </div>
-  </nav>
+  </section>
 
-  <main>
-    <!-- SECTION 1: Hero -->
-    <section class="hero-section">
-      <div class="text">
-        <h2>Hi, I'm Harshvardhan 👋</h2>
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+
+    <p>
+      I’m a Computer Science Engineer specialized in AI & ML, and a trained
+      Full Stack Java Developer. I enjoy building intelligent applications
+      and creating user-friendly digital experiences. My goal is to merge
+      smart systems with scalable real-world software solutions.
+    </p>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-box">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS3</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">Java</div>
+      <div class="skill-card">React.js</div>
+      <div class="skill-card">MySQL</div>
+    </div>
+  </section>
+
+  <!-- PROJECT SECTION -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+      <div class="project-card">
+        <h3>Advance National Mobile</h3>
         <p>
-            I hold a B.E. in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning. Additionally, I am proficient in end-to-end application development, having completed a Java Full Stack Development course. This portfolio showcases my ability to bridge the gap between intelligent data-driven systems and practical, deployable web applications.
+          React + Firebase based app with chatbot & mobile sales analytics.
         </p>
-
-        <div class="links">
-          <a href="#skills">
-            <i class="fa-solid fa-code"></i>
-            <span>Skills</span>
-          </a>
-          
-          <a href="#Projects">
-            <i class="fa-solid fa-pen"></i>
-            <span>Projects</span>
-          </a>
-          
-          <a href="#contact">
-            <i class="fa-solid fa-envelope"></i>
-            <span>Contact</span>
-          </a>
-        </div>
+        <a href="https://advancenationalmobile.web.app/" target="_blank">Live Demo</a>
       </div>
 
-      <div class="headshot">
-        <img src="./profile.jpeg" alt="Harshvardhan">
+      <div class="project-card">
+        <h3>FB Clone</h3>
+        <p>
+          Simple Facebook UI clone built using HTML, CSS & JS.
+        </p>
+        <a href="https://fbclone-eta.vercel.app/" target="_blank">Live Demo</a>
       </div>
-    </section>
-
-    <!-- SECTION 2: Skills -->
-    <section id="skills" class="skills-section">
-      <h2>Skills</h2>
-      <div class="text">
-        I possess strong technical skills in HTML, CSS, JavaScript, React.js, and MySQL, which enable me to design responsive user interfaces, develop dynamic web applications, and manage data efficiently.
-      </div>
-
-      <div class="cells">
-        <div class="cell">
-          <img src="./html-logo.webp" alt="html logo">
-          <span>HTML</span>
-        </div> 
-        <div class="cell">
-          <img src="./css-logo.webp" alt="css logo">
-          <span>CSS3</span>
-        </div>
-        
-        <div class="cell">
-          <img src="./JavaScript-Symbol.png" alt="javascript logo">
-          <span>JavaScript</span>
-        </div>
-        
-        <div class="cell">
-          <img src="./java-logo.png" alt="java logo">
-          <span>Java</span>
-        </div>
-        
-        <div class="cell">
-          <img src="./react-logo.webp" alt="react logo">
-          <span>React.js</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3: Projects -->
-     <section class="projectmain">
-      <h2>PROJECTS</h2>
-     
-     <div id="Projects" class="Projects-section">
-        <div class="project1">
-          <h3>Advance National Mobile </h3>
-          <h4>
-          <P> Tools Used: ReactJS, Firebase
-            <ul>
-             It uses a smart chatbot.
-            <ul>    	
-            It shows simple, clear analysis of mobile sales for better decisions.
-            </ul>
-            <br>
-            <a href="https://advancenationalmobile.web.app/" target="_blank" rel="noopener noreferrer">Live Link</a>
-        </P>
-        <h4>
-        </div>
-        <div class="project1">
-          <h3>FB CLONE </h3>
-          <h4> In software development, a "Facebook clone" is a project (often for learning purposes) that replicates the core features and user interface of the original Facebook platform using programming languages like HTML, CSS</h4>
-        </div>
-        </div>
-     </section>
-
-    <!-- SECTION 5: Contact -->
-    <section id="contact" class="contact-section">
-      <h2>Contact</h2>
-
-      <div class="group">
-        <div class="text">
-           I am actively seeking challenging Junior Developer or Full Stack Engineer roles. Whether you're a recruiter with an opportunity or a team looking for a motivated and skilled developer, please reach out.I look forward to contributing my technical skills and enthusiasm to your organization. I will respond to all professional inquiries within 24 hours.
-        </div>
-
-        <form>
-          <label for="name">Name</label>
-          <input type="text" id="name">
-
-          <label for="email">Email</label>
-          <input type="email" id="email">
-
-          <label for="message">Message</label>
-          <textarea id="message" cols="30" rows="10"></textarea>
-
-          <button type="submit">Send Message</button>
-        </form>
-      </div>
-    </section>
-    <div>
-    <section class="footer">
-      <p>© 2025Harshvardhan kadam. All rights reserved.</p>
-    </section>
     </div>
-  </main>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <textarea placeholder="Your Message" required></textarea>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © 2025 Harshvardhan Kadam. All Rights Reserved.
+  </footer>
+
 </body>
 </html>
